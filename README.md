@@ -1,0 +1,1 @@
+Kociemba two-phase solver with iterative deepening on phase 1 and IDA* on phase 2. Budgets search by node count for determinism.
